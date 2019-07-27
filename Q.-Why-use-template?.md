@@ -1,7 +1,7 @@
 A. 포인터 클라우드 타입이 여러가지가 있기 때문에 `template`를 사용한다.
 
 
-**Templates and Pointers**
+참고로 **Templates and Pointers**
 템플릿에 의존하는 `포인터`를 사용할 때면 `typename`이 사용되는 것을 볼 수 있다. 
 ```cpp
 typename pcl::PointCloud<PointT>::Ptr ProcessPointClouds<PointT>::FilterCloud(typename pcl::PointCloud<PointT>::Ptr cloud, float filterRes, Eigen::Vector4f minPoint, Eigen::Vector4f maxPoint)
