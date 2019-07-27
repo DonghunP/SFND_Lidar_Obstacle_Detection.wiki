@@ -23,7 +23,9 @@ Iteration을 하여 가장 많은 Inliers를 가지고 있는 혹은 가장 낮�
 Distance between point ![eq](https://latex.codecogs.com/svg.latex?%28x_%7B0%7D%2C%20y_%7B0%7D%29) and line ![eq](https://latex.codecogs.com/svg.latex?ax%20&plus;%20by%20&plus;%20c%20%3D%200) is below.  
   
  ![eq](https://latex.codecogs.com/svg.latex?d%20%3D%20%5Cfrac%7B%5Cleft%20%7C%20a%28x_%7B0%7D%29%20&plus;%20b%28y_%7B0%7D%29%20&plus;%20c%20%5Cright%20%7C%7D%7B%5Csqrt%7Ba%5E2%20&plus;%20b%5E2%7D%7D)
-
+  
+**2D RANSAC 다이어그램**  
+  
 ---
 ### ▶3D 공간상에서 RANSAC
 **공간상의 세점으로 만든 평면의 방정식**:  
@@ -51,6 +53,9 @@ Distance between point ![eq](https://latex.codecogs.com/svg.latex?%28x_%7B0%7D%2
 Distance between a point (x, y, z) and a plane Ax + By + Cz = D is below.  
   
 ![eq](https://latex.codecogs.com/svg.latex?d%20%3D%20%5Cfrac%7B%5Cleft%20%7C%20A*x%20&plus;%20B*y%20&plus;%20C*z%20&plus;%20D%20%5Cright%20%7C%7D%7B%5Csqrt%28A%5E2%20&plus;%20B%5E2%20&plus;%20C%5E2%29%7D)
+  
+**3D RANSAC 다이어그램**  
+  
 
 ---
 **결론**:  
