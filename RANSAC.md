@@ -9,3 +9,9 @@ Iteration을 하여 가장 많은 Inliers를 가지고 있는 혹은 가장 낮�
   
 **하이퍼 파라미터** : Distance tolerance, Number of iterataion, Number 'n' percent.
 
+  
+  
+**두 점을 잇는 선분 공식**:  
+  
+![eq](https://latex.codecogs.com/png.latex?%28y1%20-%20y2%29x%20&plus;%20%28x2%20-%20x1%29y%20&plus;%20%28x1*y2%20-%20x2*y1%29%20%3D%200)  
+
