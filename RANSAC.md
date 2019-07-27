@@ -4,4 +4,4 @@ Random Sample Consensus
   
 **하이퍼 파라미터** : Distance tolerance, Number of iterataion.
 
-<img src="media/ransac-linie-animiert.gif" width="700" height="400" />
+<img src="https://github.com/DonghunP/SFND_Lidar_Obstacle_Detection/media/ransac-linie-animiert.gif" width="700" height="400" />
