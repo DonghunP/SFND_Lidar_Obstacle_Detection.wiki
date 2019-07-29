@@ -11,9 +11,21 @@ maxsize : 클러스터에 속한 데이터가 너무 많다면 객체 여러 개
 
 ---
 **KD-Tree**:  
-서로 다른 축의 점들을 분리시키는 이진 트리.  점들을 영역을 분할해 분리시킴으로써 nearest neighbor search가 euclidian clustering 알고리즘을 이용해 더 빨리 검색할 수 있게 해준다. 
+서로 다른 축의 점들을 분리시키는 이진 트리.  점들을 영역을 분할해 분리시킴으로써 nearest neighbor search가 euclidian clustering 알고리즘을 이용해 더 빨리 검색할 수 있게 해준다.  
+ 
+노드 삽입시에 (x값을 기준으로, y값을 기준으로) 번갈아 가면서 삽입을 한다. 이때 트리의 발란스를 맞추기 위해 포인트 삽입전에 (x값을 기준으로 정렬, y값을 기준으로 정렬)한 후에 삽입하도록 한다. 
   
+노드 삽입 후에는 주어진 target 포인트에 가까운 트리 상에서의 nearby point를 찾는다. 이분 탐색으로 영역을 분할하면서 검색을 하기 때문에 빠르게 nearby points를 찾을 수 있는 장점이 있다.
   
+---
+**노드의 삽입**:  
+첫번째 방법) 루트에서 시작하여 노드 포인터를 전달할 수 있다. 노드 대체시에 이중 포인터를 dereference하고 새로 만든 노드에 할당할 수 있다.
+(You could pass in a pointer to the node, starting at root, and then when you want to replace a node you can dereference the double pointer and assign it to the newly created node.)  
+  
+두번째 방법) 참조자를 사용할 수도 있다.  
+
+
+ 
 
 
 
