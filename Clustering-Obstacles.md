@@ -47,7 +47,9 @@ EuclideanCluster():
   
 두번째 방법) 참조자를 사용할 수도 있다.  
 
-
+---
+**Bounding Box가 항상 최선일까**:  
+PCA를 이용하면 박스를 회전 시켜 물체에 더욱 fitting 시킬 수 있다([link](http://codextechnicanum.blogspot.com/2015/04/find-minimum-oriented-bounding-box-of.html))
  
 
 
