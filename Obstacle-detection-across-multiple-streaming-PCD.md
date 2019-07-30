@@ -16,7 +16,9 @@ Filtered Cloud를 도로와 장애물 두가지로 나눈다(ransac/segmentation
 장애물을 Clustering 한다. -> Clustring 된 장애물을 Bounding Box 한다. -->  
 (PlaneCloud, Clusters, Boxes)를 랜더링한다.  
 
-
+---
+**Trackine**:  
+Tracking하는 방법은 연속된 프레임간 Detect된 물체를 Proximity 기반으로 Associate하는 것이다.
 
 ---
 ※ real PCD 데이터는 Intensity value를 색깔로 표현한다.  
