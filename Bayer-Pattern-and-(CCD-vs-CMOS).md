@@ -23,5 +23,6 @@ CMOS sensors were originally used for machine vision applications, but the image
 
 ---
 [Reference]  
+https://www.youtube.com/watch?v=D4ffxdVewCg
 https://docs.opencv.org/3.1.0/de/d25/imgproc_color_conversions.html  
  
