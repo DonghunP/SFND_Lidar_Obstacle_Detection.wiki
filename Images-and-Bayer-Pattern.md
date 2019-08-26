@@ -1,1 +1,0 @@
-![filter_array.png](https://www.dropbox.com/s/nxpw56b8n9bjphh/color-filter-array.png?dl=0)
