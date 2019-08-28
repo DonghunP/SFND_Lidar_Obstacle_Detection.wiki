@@ -22,6 +22,45 @@ Lidar로 부터 안정적인 TTC를 얻기 위해서는 2가지 스텝을 필요
 1. 도로상에 매핑된 라이다 정보를 제거한다.  
 2. 낮은 반사율을 보이는 라이다 매핑 정보를 제거한다.   
   
+라이다 포인트 정보는 다음과 같다.
+```c++
+struct LidarPoint { // single lidar point in space
+    double x, y, z; // point position in m
+    double r; // point reflectivity in the range 0-1
+};
+```
+  
+TTC를 계산하는 함수는 다음과 같다.
+```c++
+void computeTTCLidar(std::vector<LidarPoint> &lidarPointsPrev, 
+                     std::vector<LidarPoint> &lidarPointsCurr, double &TTC)
+{
+    // auxiliary variables
+    double dT = 0.1; // time between two measurements in seconds
+
+    // find closest distance to Lidar points 
+    double minXPrev = 1e9, minXCurr = 1e9;
+    for(auto it=lidarPointsPrev.begin(); it!=lidarPointsPrev.end(); ++it) {
+        minXPrev = minXPrev>it->x ? it->x : minXPrev;
+    }
+
+    for(auto it=lidarPointsCurr.begin(); it!=lidarPointsCurr.end(); ++it) {
+        minXCurr = minXCurr>it->x ? it->x : minXCurr;
+    }
+
+    // compute TTC from both measurements
+    TTC = minXCurr * dT / (minXPrev-minXCurr);
+}
+```
+#### 몇가지 예상 가능한 문제점
+하지만, 위의 코드는 가장 하단의 Outlierpoint가 가장 하단의 점으로 잡힐 수도 있다. 
+" It is thus a good idea to perform a more robust computation of minXCurr and minXPrev which is able to cope with a certain number of outliers."
+  
+또한 자차가 속한 라인을 기준으로 좌, 우 라인에 속한 포인터들은 고려되지 않아야 한다. 
+
+---
+### Estimating TTC with camera 
+
 
 ---
 ※ 참고로, Radar는 Doppler 효과로 인해 되돌아오는 전자기파의 `frequency shift`를 이용하여 속도를 직접 측정할 수 있다.  
