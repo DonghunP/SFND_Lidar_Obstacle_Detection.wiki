@@ -103,7 +103,7 @@ d0를 d1식에 대립하면,
 ![img](https://video.udacity-data.com/topher/2019/April/5cbf8c08_new-group-1/new-group-1.jpg)    
 키포인트를 프레임이 달라도 추적할 수 있다면, 키포인트 사이 거리를 `ho/h1`을 대신하는데 사용할 수 있다.  
   
-![eq](https://latex.codecogs.com/svg.latex?%5Clarge%20%5Cfrac%7Bh_1%7D%7Bh_0%7D%5Capprox%20%5Csum_%7Bk%7D%5E%7Bnum%20k%7D%5Cfrac%7Bd_k%7D%7Bd_%7Bk%7D%27%7D)  
+![eq](https://latex.codecogs.com/svg.latex?%5Clarge%20%5Cfrac%7Bh_1%7D%7Bh_0%7D%5Capprox%20%5Cfrac%7B1%7D%7Bk%7D%5Csum_%7Bk%7D%5E%7Bnum%20k%7D%5Cfrac%7Bd_k%7D%7Bd_%7Bk%7D%27%7D)  
   
 정리하자면 Camera를 이용한 TTC 측정 4단계는 다음과 같다.
 ```
