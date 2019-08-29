@@ -112,14 +112,16 @@ d0를 d1식에 대립하면,
 3) 연속(successive) 프레임간 동일(correspondence) 키포인트를 매칭한다(키포인트 정보는 TTC공식의 `h0/h1`을 대신할 수 있다).
 4) 동일 키포인트간의 이동(relative distance)을 측정한다.
 ```
-이때 `h0/h1`을 대신한 `dk/dk'`는 전체 합의 평균 보다 중간값(median)이 낫다고(robust) 한다.
----
-  
-※ 참고로, Radar는 Doppler 효과로 인해 되돌아오는 전자기파의 `frequency shift`를 이용하여 속도를 직접 측정할 수 있다.  
+이때 `h0/h1`을 대신한 `dk/dk'`는 전체 합의 평균 보다 중간값(median)이 낫다고(robust) 한다.  
   
 ---
 ### Question  
 Q. **Bounding Box 정보가 항상 차의 크기와 종횡비를 반영하는 것은 아니지만, TTC는 주로 앞차와의 관계를 나타내고 앞차의 모양은 비교적 균일하니 Bounding Box로 높이 변화는 구하는 것도 괜찮지 않을까?**
     
 A. Collision은 옆에서 갑자기 끼어든 차량과도 일어날 수 있다. 그렇게 된다면 옆모습 Box와 뒷모습 Box는 균일하다고 할 수 없다.  
+  
+---
+  
+※ 참고로, Radar는 Doppler 효과로 인해 되돌아오는 전자기파의 `frequency shift`를 이용하여 속도를 직접 측정할 수 있다.  
+  
   
