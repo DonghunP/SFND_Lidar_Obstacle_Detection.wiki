@@ -11,6 +11,7 @@ t0에서의 Posterior와 t1에서의 Posterior를 곱한다.
 (Prior와 Posterior의 곱)  
  
 (quiz: Sense Fuction) 부터 이어서 듣기  
+  
 ---  
   
 GPS(Global Positioning System)  
