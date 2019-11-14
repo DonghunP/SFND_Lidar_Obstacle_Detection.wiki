@@ -1,3 +1,4 @@
+Q. Why use template?
 A. 포인터 클라우드 타입이 여러가지가 있기 때문에 `template`를 사용한다.
 
 
